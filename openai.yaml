@@ -1,0 +1,4 @@
+interface:
+  display_name: "Supervisor Agent Orchestration"
+  short_description: "Codex-native subagent orchestration"
+  default_prompt: "Use $supervisor-agent-orchestration for Codex-native supervisor orchestration with runtime model-role routing and quality gates."
